@@ -1,0 +1,162 @@
+[
+ {
+  "id": "canteen-frontier",
+  "name": "Frontier",
+  "category": "canteen",
+  "area": "Faculty of Science",
+  "lat": 1.2964152887081777,
+  "lng": 103.78036558548233,
+  "hours": "Mon-Fri 07:30-20:00, Sat 07:30-15:00, Sun/PH closed; vacation Mon-Fri 07:00-19:00, Sat 07:00-14:00, Sun/PH closed",
+  "details": "seats 700, 15 stalls, halal stalls, vegetarian options"
+ },
+ {
+  "id": "canteen-central-square",
+  "name": "Central Square",
+  "category": "canteen",
+  "area": "Yusof Ishak House",
+  "lat": 1.2984323093116565,
+  "lng": 103.77519859345162,
+  "hours": "Mon-Fri 08:00-20:00, Sat 08:30-14:30, Sun/PH closed",
+  "details": "seats 314, 6 stalls, halal stalls, vegetarian options"
+ },
+ {
+  "id": "canteen-pgp",
+  "name": "PGP Canteen",
+  "category": "canteen",
+  "area": "Prince George's Park",
+  "lat": 1.2908865499056028,
+  "lng": 103.78085687162289,
+  "hours": "Mon-Fri 07:30-20:00, Sat-Sun 08:00-20:00; vacation Mon-Fri 07:30-20:00, Sat-Sun 08:00-20:00",
+  "details": "seats 308, 11 stalls, no halal stalls listed, vegetarian options"
+ },
+ {
+  "id": "canteen-techno-edge",
+  "name": "Techno Edge",
+  "category": "canteen",
+  "area": "College of Design and Engineering",
+  "lat": 1.2978477549627496,
+  "lng": 103.77165198035571,
+  "hours": "Mon-Fri 07:00-20:00, Sat 07:30-14:00, Sun/PH closed; vacation Mon-Fri 07:00-20:00, Sat 07:30-14:00, Sun/PH closed",
+  "details": "seats 450, 12 stalls, halal stalls, vegetarian options"
+ },
+ {
+  "id": "canteen-the-deck",
+  "name": "The Deck",
+  "category": "canteen",
+  "area": "College of Design and Engineering",
+  "lat": 1.2944219250418836,
+  "lng": 103.77256122716878,
+  "hours": "Mon-Fri 07:00-20:00, Sat 07:30-14:00, Sun/PH closed; vacation Mon-Fri 07:00-20:00, Sat 07:30-14:00, Sun/PH closed",
+  "details": "seats 450, 12 stalls, halal stalls, vegetarian options"
+ },
+ {
+  "id": "canteen-the-terrace",
+  "name": "The Terrace",
+  "category": "canteen",
+  "area": "Computing 3 (COM3)",
+  "lat": 1.2943811718774203,
+  "lng": 103.77433814074732,
+  "hours": "Mon-Sat 07:30-19:00, Sun closed; vacation Mon-Sat 07:30-19:00, Sun closed",
+  "details": "seats 756, no halal stalls listed"
+ },
+ {
+  "id": "canteen-fine-food",
+  "name": "Fine Food",
+  "category": "canteen",
+  "area": "UTown (Town Plaza)",
+  "lat": 1.3040313498428027,
+  "lng": 103.77354161780208,
+  "hours": "Mon-Sun 08:00-20:30; vacation Mon-Sun 08:00-20:30",
+  "details": "seats 410, 14 stalls, halal stalls"
+ },
+ {
+  "id": "canteen-flavours",
+  "name": "Flavours",
+  "category": "canteen",
+  "area": "UTown (Stephen Riady Centre)",
+  "lat": 1.3044003832968651,
+  "lng": 103.77298312942845,
+  "hours": "Mon-Sun 07:30-20:30; vacation Mon-Sun 07:30-20:30",
+  "details": "seats 700, 11 stalls, halal stalls"
+ },
+ {
+  "id": "printer-e1-level6",
+  "name": "Printer, E1 Level 6 Study Corner (beside tutorial room E1-06-16)",
+  "category": "printer",
+  "area": "E1",
+  "lat": 1.2987234477304708,
+  "lng": 103.7711628721659,
+  "hours": "Daily 24 hours",
+  "details": "Student printing station"
+ },
+ {
+  "id": "printer-e3-level6",
+  "name": "Printer, E3 Level 6",
+  "category": "printer",
+  "area": "E3",
+  "lat": 1.2993341800436138,
+  "lng": 103.77181238459862,
+  "hours": "Daily 24 hours",
+  "details": "Student printing station"
+ },
+ {
+  "id": "sports-gym-utown",
+  "name": "UCS Gym",
+  "category": "sports-gym",
+  "area": "University Sports Centre, NUS Campus",
+  "lat": 1.299648492407296,
+  "lng": 103.77551730005814,
+  "hours": "Mon-Fri: 7am-11pm, Sat-Sun: 8am-10pm",
+  "details": "gym"
+ },
+ {
+  "id": "sports-gym-eusoff",
+  "name": "UTown Gym",
+  "category": "sports-gym",
+  "area": "University Town, NUS Campus",
+  "lat": 1.3058824627261878,
+  "lng": 103.7727738270419,
+  "hours": "Mon-Fri: 7am-11pm, Sat-Sun: 8am-10pm",
+  "details": "gym"
+ },
+ {
+  "id": "sports-gym-ync",
+  "name": "NUS Gym (YNC)",
+  "category": "sports-gym",
+  "area": "Yale-NUS College, NUS Campus",
+  "lat": 1.3187647548105907,
+  "lng": 103.81650587332433,
+  "hours": "Mon-Fri: 7am-11pm, Sat-Sun: 8am-10pm",
+  "details": "gym"
+ },
+ {
+  "id": "sports-pool-utown",
+  "name": "UTown Infinity Pool",
+  "category": "sports-swimming",
+  "area": "University Town, NUS Campus",
+  "lat": 1.3051276808898142,
+  "lng": 103.77237775074859,
+  "hours": "Mon-Fri: 7am-9pm, Sat-Sun: 8am-8pm",
+  "details": "swimming"
+ },
+ {
+  "id": "sports-pool-utown-2",
+  "name": "USC Swimming Pool",
+  "category": "sports-swimming",
+  "area": "University Sports Centre, NUS Campus",
+  "lat": 1.2998213715872569,
+  "lng": 103.77596553040573,
+  "hours": "Mon-Fri: 7am-9pm, Sat-Sun: 8am-8pm",
+  "details": "swimming"
+ },
+ {
+  "id": "sports-badminton-utown",
+  "name": "MPSH5 Badminton Court",
+  "category": "sports-badminton",
+  "area": "MPSH5, University Sports Centre, NUS Campus",
+  "lat": 1.300400807583099,
+  "lng": 103.77630734223835,
+  "hours": "Mon-Fri: 7am-11pm, Sat-Sun: 8am-10pm",
+  "details": "badminton"
+ }
+]
