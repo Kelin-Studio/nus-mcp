@@ -1,5 +1,5 @@
 export interface Config {
-  /** NUS NextBus gateway (https://github.com/EdwardZehuaZhang/nus-nextbus-redesign-be). */
+  /** NUS NextBus gateway. */
   gatewayUrl: string;
   /** Public JSON feeds on nussu.net. */
   nussuUrl: string;

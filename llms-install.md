@@ -1,6 +1,8 @@
 # NUS MCP: install for Cline and other agents
 
-nus-mcp is a remote MCP server. There is nothing to clone, build or install, and no API key.
+nus-mcp is a remote MCP server. There is nothing to clone, build or install, and no API key. The server URL is `https://www.nusmaps.com/mcp` (Streamable HTTP, no sign-in).
+
+## Cline
 
 Add this to the Cline MCP settings (`cline_mcp_settings.json`):
 
@@ -15,7 +17,22 @@ Add this to the Cline MCP settings (`cline_mcp_settings.json`):
 }
 ```
 
-Tools (all read-only): `get_bus_arrivals`, `list_bus_stops`, `get_active_buses`, `get_service_announcements`, `search_venues`, `get_directions_link`, `search_modules`, `get_module`, `list_nussu_events`, `list_nussu_clubs`.
+## Codex
+
+Add this to `~/.codex/config.toml`, then restart Codex:
+
+```toml
+[mcp_servers.nus-campus]
+url = "https://www.nusmaps.com/mcp"
+```
+
+## Direct MCP connection
+
+Any client that supports remote MCP servers over Streamable HTTP can connect to `https://www.nusmaps.com/mcp` with no authentication. Pick "HTTP" or "Streamable HTTP" as the transport, leave the auth fields empty, and name the server `nus-campus`.
+
+## Tools
+
+All read-only: `get_bus_arrivals`, `list_bus_stops`, `get_active_buses`, `get_service_announcements`, `search_venues`, `get_directions_link`, `search_modules`, `get_module`, `list_nussu_events`, `list_nussu_clubs`.
 
 Check it works: ask "When is the next D1 at the UTown bus stop?" or "What are the prerequisites for CS2030?"
 
