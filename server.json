@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.nusmaps/mcp",
+  "description": "Free NUS student tools: shuttle bus arrivals, campus venues, NUSMods modules, NUSSU events.",
+  "repository": { "url": "https://github.com/EdwardZehuaZhang/nus-mcp", "source": "github" },
+  "version": "0.1.0",
+  "websiteUrl": "https://www.nusmaps.com/developers",
+  "remotes": [{ "type": "streamable-http", "url": "https://www.nusmaps.com/mcp" }]
+}

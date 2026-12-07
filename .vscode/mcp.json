@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "nus-campus": {
+      "type": "http",
+      "url": "https://www.nusmaps.com/mcp"
+    }
+  }
+}

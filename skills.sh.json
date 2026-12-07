@@ -1,0 +1,11 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "NUS Campus",
+      "description": "NUS shuttle bus times, campus places, NUSMods modules and NUSSU events, over the free nus-mcp server.",
+      "skills": ["nus-campus", "nus-modules"]
+    }
+  ]
+}

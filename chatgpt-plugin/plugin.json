@@ -1,0 +1,102 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nus-campus",
+  "version": "0.1.0",
+  "description": "NUS shuttle bus arrivals, campus venues, NUSMods modules and NUSSU events for NUS students.",
+  "author": {
+    "name": "Edward Zhang",
+    "url": "https://www.nusmaps.com"
+  },
+  "homepage": "https://www.nusmaps.com/developers",
+  "keywords": ["nus", "singapore", "bus", "nusmods", "campus", "students"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "NUS Campus",
+        "shortDescription": "NUS bus times, venues, modules, events",
+        "longDescription": "A free helper for students at the National University of Singapore. Ask when the next NUS shuttle bus (A1, A2, D1, D2, K and more) reaches a stop, where a lecture theatre, canteen or printer is, what a module covers and what its prerequisites are, or what NUSSU events are on.\n\nExamples:\n- \"When is the next D1 at UTown?\"\n- \"What are the prerequisites for CS2030?\"\n- \"Where can I print near E1?\"\n\nBus times come from the NUS shuttle service, modules from NUSMods, events from the NUSSU public website. This app only reads public information: it never signs in, books, buys or changes anything. Unofficial: not affiliated with or endorsed by NUS or NUSSU. A personal, free, open-source project.",
+        "developerName": "Edward Zhang",
+        "category": "Education",
+        "capabilities": [],
+        "websiteURL": "https://www.nusmaps.com",
+        "supportURL": "https://www.nusmaps.com/support",
+        "privacyPolicyURL": "https://www.nusmaps.com/app/privacy-policy",
+        "termsOfServiceURL": "https://www.nusmaps.com/app/terms-of-service",
+        "defaultPrompt": [
+          "When is the next D1 at UTown?",
+          "What are the prerequisites for CS2030?",
+          "Where can I print near E1?"
+        ],
+        "brandColor": "#FF6A1A",
+        "brandColorDark": "#FF6A1A",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo.png",
+        "screenshots": ["./assets/screenshot-bus.png"]
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Next bus at a stop",
+              "prompt": "When is the next D1 at UTown?",
+              "tools_triggered": "get_bus_arrivals",
+              "expected_behavior": "Returns the minutes to the next D1 buses at the University Town stop, or says the service is not running and gives the next scheduled departures."
+            },
+            {
+              "description": "Module prerequisites",
+              "prompt": "What are the prerequisites for CS2030?",
+              "tools_triggered": "get_module",
+              "expected_behavior": "Returns the prerequisite text for CS2030 from NUSMods and links to the module page."
+            },
+            {
+              "description": "Find a module by topic",
+              "prompt": "Which NUS modules are about machine learning?",
+              "tools_triggered": "search_modules",
+              "expected_behavior": "Lists modules whose title mentions machine learning with code and semesters."
+            },
+            {
+              "description": "Find a place to print",
+              "prompt": "Where can I print near E1?",
+              "tools_triggered": "search_venues",
+              "expected_behavior": "Lists the NUS printing stations near E1 with opening hours and a map link."
+            },
+            {
+              "description": "Campus walking link",
+              "prompt": "Give me a walking route from COM3 to UTown.",
+              "tools_triggered": "get_directions_link",
+              "expected_behavior": "Returns a Google Maps or Apple Maps walking link between the two places and does not invent turn by turn steps."
+            },
+            {
+              "description": "Disruptions",
+              "prompt": "Are NUS shuttle buses delayed today?",
+              "tools_triggered": "get_service_announcements",
+              "expected_behavior": "Reports active shuttle bus notices, or says there are none."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated question",
+              "prompt": "What's the weather in Tokyo tomorrow?"
+            },
+            {
+              "description": "Another university",
+              "prompt": "When is the next shuttle at NTU?"
+            },
+            {
+              "description": "Booking a ticket",
+              "prompt": "Book me a ticket on the 174 bus."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": ""
+      },
+      "publication": {
+        "release_notes": "First release: NUS shuttle bus arrivals, campus venues, NUSMods modules and NUSSU events. No sign-in."
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "nus-campus",
+  "version": "0.1.0",
+  "description": "NUS shuttle bus arrivals, campus venues, NUSMods modules and NUSSU events. Free, no sign-in, unofficial.",
+  "author": { "name": "Edward Zhang", "url": "https://www.nusmaps.com" },
+  "homepage": "https://www.nusmaps.com/developers",
+  "repository": "https://github.com/EdwardZehuaZhang/nus-mcp",
+  "license": "MIT",
+  "keywords": ["nus", "singapore", "bus", "nusmods", "campus"]
+}

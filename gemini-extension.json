@@ -1,0 +1,11 @@
+{
+  "name": "nus-campus",
+  "version": "0.1.0",
+  "description": "NUS shuttle bus arrivals, campus venues, NUSMods modules and NUSSU events for students at the National University of Singapore. No sign-in. Unofficial.",
+  "mcpServers": {
+    "nus-campus": {
+      "httpUrl": "https://www.nusmaps.com/mcp"
+    }
+  },
+  "contextFileName": "skills/nus-campus/SKILL.md"
+}
