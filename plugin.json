@@ -4,13 +4,23 @@
   "version": "0.1.0",
   "description": "NUS shuttle bus arrivals, campus venues, NUSMods modules and NUSSU events for students at the National University of Singapore. Bundles the free nus-mcp server (remote, no sign-in) and two skills. Unofficial.",
   "author": {
-    "name": "Edward Zhang",
-    "url": "https://www.nusmaps.com"
+    "name": "Kelin Studio",
+    "url": "https://www.kelin.studio"
   },
   "homepage": "https://www.nusmaps.com/developers",
-  "repository": "https://github.com/EdwardZehuaZhang/nus-mcp",
+  "repository": "https://github.com/Kelin-Studio/nus-mcp",
   "license": "MIT",
-  "keywords": ["nus", "singapore", "university", "bus", "nextbus", "nusmods", "modules", "campus", "mcp"],
+  "keywords": [
+    "nus",
+    "singapore",
+    "university",
+    "bus",
+    "nextbus",
+    "nusmods",
+    "modules",
+    "campus",
+    "mcp"
+  ],
   "extensions": {
     "com.nusmaps": {
       "mcp": {

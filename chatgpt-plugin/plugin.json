@@ -4,18 +4,25 @@
   "version": "0.1.0",
   "description": "NUS shuttle bus arrivals, campus venues, NUSMods modules and NUSSU events for NUS students.",
   "author": {
-    "name": "Edward Zhang",
-    "url": "https://www.nusmaps.com"
+    "name": "Kelin Studio",
+    "url": "https://www.kelin.studio"
   },
   "homepage": "https://www.nusmaps.com/developers",
-  "keywords": ["nus", "singapore", "bus", "nusmods", "campus", "students"],
+  "keywords": [
+    "nus",
+    "singapore",
+    "bus",
+    "nusmods",
+    "campus",
+    "students"
+  ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "NUS Campus",
         "shortDescription": "NUS bus times, venues, modules, events",
-        "longDescription": "A free helper for students at the National University of Singapore. Ask when the next NUS shuttle bus (A1, A2, D1, D2, K and more) reaches a stop, where a lecture theatre, canteen or printer is, what a module covers and what its prerequisites are, or what NUSSU events are on.\n\nExamples:\n- \"When is the next D1 at UTown?\"\n- \"What are the prerequisites for CS2030?\"\n- \"Where can I print near E1?\"\n\nBus times come from the NUS shuttle service, modules from NUSMods, events from the NUSSU public website. This app only reads public information: it never signs in, books, buys or changes anything. Unofficial: not affiliated with or endorsed by NUS or NUSSU. A personal, free, open-source project.",
-        "developerName": "Edward Zhang",
+        "longDescription": "A free helper for students at the National University of Singapore. Ask when the next NUS shuttle bus (A1, A2, D1, D2, K and more) reaches a stop, where a lecture theatre, canteen or printer is, what a module covers and what its prerequisites are, or what NUSSU events are on.\n\nExamples:\n- \"When is the next D1 at UTown?\"\n- \"What are the prerequisites for CS2030?\"\n- \"Where can I print near E1?\"\n\nBus times come from the NUS shuttle service, modules from NUSMods, events from the NUSSU public website. This app only reads public information: it never signs in, books, buys or changes anything. Unofficial: not affiliated with or endorsed by NUS or NUSSU. A free, open-source project by Kelin Studio.",
+        "developerName": "Kelin Studio",
         "category": "Education",
         "capabilities": [],
         "websiteURL": "https://www.nusmaps.com",
@@ -33,7 +40,9 @@
         "composerIconDark": "./assets/icon.png",
         "logo": "./assets/logo.png",
         "logoDark": "./assets/logo.png",
-        "screenshots": ["./assets/screenshot-bus.png"]
+        "screenshots": [
+          "./assets/screenshot-bus.png"
+        ]
       },
       "onboardingSkill": "./skills/get-started/SKILL.md",
       "review": {

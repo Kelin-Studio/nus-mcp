@@ -4,7 +4,7 @@
 
 NUS shuttle bus arrivals, campus venues, NUSMods modules and NUSSU events, inside your AI app. Ask Claude, ChatGPT, Gemini, Cursor or any MCP client "when is the next D1 at UTown?" or "what are the prerequisites for CS2030?" and get an answer from live public data.
 
-Free, read-only, no sign-in. A personal open-source project by an NUS student. **Unofficial: not affiliated with or endorsed by NUS or NUSSU.**
+Free, read-only, no sign-in. A free, open-source project by Kelin Studio. **Unofficial: not affiliated with or endorsed by NUS or NUSSU.**
 
 Cline and other agents: see [llms-install.md](llms-install.md).
 
@@ -22,7 +22,7 @@ https://www.nusmaps.com/mcp
 | ChatGPT | Settings → Apps → Advanced → **Developer mode**, create an app with the address, **No authentication** |
 | Claude Code | `claude mcp add --transport http nus-campus https://www.nusmaps.com/mcp` |
 | Cursor | [Add to Cursor](https://cursor.com/install-mcp?name=nus-campus&config=eyJ1cmwiOiJodHRwczovL3d3dy5udXNtYXBzLmNvbS9tY3AifQ==), or the server from `.mcp.json` in this repo |
-| Gemini CLI | `gemini extensions install https://github.com/EdwardZehuaZhang/nus-mcp` |
+| Gemini CLI | `gemini extensions install https://github.com/Kelin-Studio/nus-mcp` |
 | Any Agent Plugins client | This repo is an [Agent Plugins](https://agent-plugins.org) package: `plugin.json` + `mcp.json` + `skills/` |
 | VS Code | [Install in VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=nus-campus&config=%7B%22type%22:%22http%22%2C%22url%22:%22https://www.nusmaps.com/mcp%22%7D), or `.vscode/mcp.json` in this repo |
 | Copilot Studio, Perplexity | Add a custom MCP connector with the address above |
@@ -84,4 +84,4 @@ then connect a client to `http://localhost:8787/mcp`. The handler in `server/src
 - Support: https://www.nusmaps.com/support
 - Privacy: https://www.nusmaps.com/app/privacy-policy
 
-This repo holds the server source, the client configuration, two skills (`npx skills add EdwardZehuaZhang/nus-mcp`: `nus-campus` and `nus-modules`) and the plugin manifests for Cursor, Claude Code, Gemini CLI and LobeHub. MIT licence.
+This repo holds the server source, the client configuration, two skills (`npx skills add Kelin-Studio/nus-mcp`: `nus-campus` and `nus-modules`) and the plugin manifests for Cursor, Claude Code, Gemini CLI and LobeHub. MIT licence.

@@ -1,0 +1,16 @@
+{
+  "name": "nus-campus",
+  "description": "Free NUS tools for AI apps: shuttle bus arrivals, campus venues, NUSMods modules and NUSSU events",
+  "owner": {
+    "name": "Kelin Studio",
+    "email": "social@kelin.studio",
+    "url": "https://www.kelin.studio"
+  },
+  "plugins": [
+    {
+      "name": "nus-campus",
+      "source": "./",
+      "description": "NUS shuttle bus arrivals, campus venues, NUSMods modules and NUSSU events for students at the National University of Singapore. Free, read-only, no sign-in. Unofficial."
+    }
+  ]
+}

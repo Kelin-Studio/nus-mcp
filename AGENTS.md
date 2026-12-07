@@ -4,7 +4,7 @@ Instructions for AI coding agents working in this repository or using the NUS MC
 
 ## What this repository is
 
-The source and client configuration of `nus-mcp`, a free, read-only MCP server for students at the National University of Singapore. It is a personal, non-commercial, unofficial project. The hosted copy runs at `https://www.nusmaps.com/mcp` (Streamable HTTP, no sign-in).
+The source and client configuration of `nus-mcp`, a free, read-only MCP server for students at the National University of Singapore. It is a free, non-commercial, unofficial project. The hosted copy runs at `https://www.nusmaps.com/mcp` (Streamable HTTP, no sign-in).
 
 Layout:
 

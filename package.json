@@ -4,7 +4,7 @@
   "private": true,
   "description": "Free, read-only MCP server for NUS students: shuttle bus arrivals, campus venues, NUSMods modules, NUSSU events. Unofficial.",
   "homepage": "https://www.nusmaps.com/developers",
-  "repository": "https://github.com/EdwardZehuaZhang/nus-mcp",
+  "repository": "https://github.com/Kelin-Studio/nus-mcp",
   "license": "MIT",
-  "author": "Edward Zhang"
+  "author": "Kelin Studio"
 }
