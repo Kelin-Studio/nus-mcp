@@ -1,6 +1,6 @@
 {
   "name": "nus-mcp-repo",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Free, read-only MCP server for NUS students: shuttle bus arrivals, campus venues, NUSMods modules, NUSSU events. Unofficial.",
   "homepage": "https://www.nusmaps.com/developers",

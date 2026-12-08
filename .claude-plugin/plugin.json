@@ -1,6 +1,6 @@
 {
   "name": "nus-campus",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "NUS shuttle bus arrivals, campus venues, NUSMods modules and NUSSU events. Free, no sign-in, unofficial.",
   "author": { "name": "Kelin Studio", "url": "https://www.kelin.studio" },
   "homepage": "https://www.nusmaps.com/developers",

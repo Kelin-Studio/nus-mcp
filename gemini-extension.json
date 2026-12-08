@@ -1,6 +1,6 @@
 {
   "name": "nus-campus",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "NUS shuttle bus arrivals, campus venues, NUSMods modules and NUSSU events for students at the National University of Singapore. No sign-in. Unofficial.",
   "mcpServers": {
     "nus-campus": {

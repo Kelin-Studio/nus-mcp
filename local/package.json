@@ -1,5 +1,6 @@
 {
   "name": "nus-mcp",
+  "mcpName": "com.nusmaps/mcp",
   "version": "0.2.0",
   "description": "Free NUS student tools that run on your own machine: timetable clashes and builder, CAP calculator, prerequisites, exam calendar, walking time, academic week. Local MCP server and CLI, no account.",
   "license": "MIT",

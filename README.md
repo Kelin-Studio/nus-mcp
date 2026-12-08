@@ -15,6 +15,8 @@ Unofficial. Not affiliated with or endorsed by NUS, NUSMods or NUSSU. Made by [K
 [![Latest release](https://img.shields.io/github/v/release/Kelin-Studio/nus-mcp?display_name=tag)](https://github.com/Kelin-Studio/nus-mcp/releases)
 [![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-com.nusmaps%2Fmcp-5b5bd6)](https://registry.modelcontextprotocol.io/v0/servers?search=com.nusmaps)
 
+![NUS Maps for AI answering a shuttle bus, a module and a printer question](assets/demo.gif)
+
 ## Install
 
 Choose your app below. The server runs at `https://www.nusmaps.com/mcp`, so you do not need to run anything yourself and there is no API key.
