@@ -184,6 +184,7 @@ Maintained by Kelin Studio. The files in this repository are licensed under [MIT
 </p>
 
 <p align="center">
+  <a href="https://github.com/groovesheet/groovesheet-mcp">GrooveSheet</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/hsauto-mcp">HS Auto</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/volumet-mcp">Volumet</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/chatfairy-mcp">ChatFairy</a> &nbsp;&middot;&nbsp;
@@ -191,6 +192,9 @@ Maintained by Kelin Studio. The files in this repository are licensed under [MIT
   <a href="https://github.com/Kelin-Studio/makanbox-mcp">Makan Box</a> &nbsp;&middot;&nbsp;
   <b>NUS Maps</b> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/redtik-mcp">RedTik</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio/onehub-mcp">Onehub</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio/eacpainting-mcp">EAC Painting</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio/yuhome-mcp">YU HOME</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/viza-mcp">VIZA</a>
 </p>
 
