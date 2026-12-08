@@ -190,7 +190,8 @@ Maintained by Kelin Studio. The files in this repository are licensed under [MIT
   <a href="https://github.com/Kelin-Studio/kelin-mcp">Kelin Studio</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/makanbox-mcp">Makan Box</a> &nbsp;&middot;&nbsp;
   <b>NUS Maps</b> &nbsp;&middot;&nbsp;
-  <a href="https://github.com/Kelin-Studio/redtik-mcp">RedTik</a>
+  <a href="https://github.com/Kelin-Studio/redtik-mcp">RedTik</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio/viza-mcp">VIZA</a>
 </p>
 
 <p align="center">
