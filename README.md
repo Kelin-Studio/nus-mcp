@@ -11,6 +11,7 @@ Unofficial. Not affiliated with or endorsed by NUS, NUSMods or NUSSU. Made by [K
 <a href="https://cursor.com/install-mcp?name=nus-campus&config=eyJ1cmwiOiJodHRwczovL3d3dy5udXNtYXBzLmNvbS9tY3AifQ=="><img src="https://img.shields.io/badge/Cursor-Install_server-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Install in Cursor" height="36"></a>
 <a href="https://insiders.vscode.dev/redirect/mcp/install?name=nus-campus&config=%7B%22type%22:%22http%22%2C%22url%22:%22https://www.nusmaps.com/mcp%22%7D"><img src="https://img.shields.io/badge/VS_Code-Install_server-0098ff?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Install in VS Code" height="36"></a>
 
+[![nus-campus MCP server](https://glama.ai/mcp/servers/Kelin-Studio/nus-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Kelin-Studio/nus-mcp)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Latest release](https://img.shields.io/github/v/release/Kelin-Studio/nus-mcp?display_name=tag)](https://github.com/Kelin-Studio/nus-mcp/releases)
 [![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-com.nusmaps%2Fmcp-5b5bd6)](https://registry.modelcontextprotocol.io/v0/servers?search=com.nusmaps)
@@ -102,6 +103,10 @@ All ten tools are read-only and need no sign-in. None books, buys, signs in or c
 | `list_nussu_clubs` | No | The NUSSU constituent clubs, how to join, and their events |
 
 Every tool has a title and `readOnlyHint: true`. The endpoint allows 60 requests a minute per IP and caches upstream data (bus times for 5 seconds, modules for 6 hours, stops and venues for a day).
+
+## Try it on Glama
+
+The [Glama listing](https://glama.ai/mcp/servers/Kelin-Studio/nus-mcp) shows the tools and the quality score. The hosted endpoint also has a [Glama connector page](https://glama.ai/mcp/connectors/com.nusmaps/mcp), where you can test it online.
 
 ## Where the data comes from
 
