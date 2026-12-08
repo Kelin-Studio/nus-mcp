@@ -30,7 +30,36 @@ url = "https://www.nusmaps.com/mcp"
 
 Any client that supports remote MCP servers over Streamable HTTP can connect to `https://www.nusmaps.com/mcp` with no authentication. Pick "HTTP" or "Streamable HTTP" as the transport, leave the auth fields empty, and name the server `nus-campus`.
 
-## Tools
+## Local tools (stdio, no account)
+
+The timetable, CAP, prerequisite, exam calendar, walking time and academic week tools run on your own machine. Nothing goes to our servers. Needs Node 20 or newer.
+
+Cline (`cline_mcp_settings.json`):
+
+```json
+{
+  "mcpServers": {
+    "nus-local": {
+      "command": "npx",
+      "args": ["-y", "nus-mcp"]
+    }
+  }
+}
+```
+
+Codex (`~/.codex/config.toml`):
+
+```toml
+[mcp_servers.nus-local]
+command = "npx"
+args = ["-y", "nus-mcp"]
+```
+
+From a shell: `npx -y nus-mcp list`, then `npx -y nus-mcp run cap_calculator '{"modules":[{"grade":"A","credits":4}]}'`.
+
+Local tools: `timetable_clash_check`, `timetable_build`, `cap_calculator`, `prerequisite_tree`, `exam_ics_export`, `walking_time`, `academic_week`.
+
+## Hosted tools
 
 All read-only: `get_bus_arrivals`, `list_bus_stops`, `get_active_buses`, `get_service_announcements`, `search_venues`, `get_directions_link`, `search_modules`, `get_module`, `list_nussu_events`, `list_nussu_clubs`.
 

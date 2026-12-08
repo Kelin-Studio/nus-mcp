@@ -25,4 +25,11 @@ The server is unofficial and not affiliated with NUS or NUSSU. Everything is rea
 - `list_nussu_events` reads NUSSU's public weekly emails on nussu.net. Dates are as announced: quote them and link to the page.
 - `list_nussu_clubs` lists the constituent clubs and how to join.
 
+## Free local tools (no account, no server)
+
+`scripts/run.sh <tool> '<json>'` runs these on the user's machine through `npx -y nus-mcp` (Node 20 or newer):
+
+- `walking_time`: `{"from":"LT17","to":"COM1-0210"}` gives distance and minutes on foot between two venues.
+- `academic_week`: `{"date":"2025-09-22"}` gives the NUS academic week (Recess Week, Reading Week, exams). Leave `date` out for today.
+
 For module questions use the `nus-modules` skill.

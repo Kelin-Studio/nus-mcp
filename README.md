@@ -59,6 +59,29 @@ Both commands use the stable `release` branch. Installing the package also adds 
 
 Bus times are minutes to the next buses. Outside service hours the shuttle feed lists scheduled departures, and the answer says so.
 
+## Free tools (run locally, no account)
+
+Seven tools run on your own machine through `npx`. They need Node 20 or newer and no account, and nothing goes to our servers. Only NUSMods is contacted, for module data.
+
+```sh
+npx -y nus-mcp list
+npx -y nus-mcp run cap_calculator '{"modules":[{"grade":"A","credits":4},{"grade":"B+","credits":4}]}'
+```
+
+To use them in an AI app, add a stdio server with command `npx` and args `-y nus-mcp` (setup for Cline and Codex is in [llms-install.md](llms-install.md#local-tools-stdio-no-account)). For Claude Code, run `claude mcp add nus-local -- npx -y nus-mcp`.
+
+| Tool | Network | What it does |
+| --- | --- | --- |
+| `timetable_clash_check` | NUSMods | Checks chosen lessons for clashes, with the first shared date and the number of clashing weeks |
+| `timetable_build` | NUSMods | Builds up to five clash free timetables for a module list, with free days and start or end limits |
+| `cap_calculator` | None | CAP from grades and credits, plus the CAP you need to reach a target |
+| `prerequisite_tree` | NUSMods | The prerequisite tree of a module, marking what you have completed |
+| `exam_ics_export` | NUSMods | An `.ics` calendar file with your module exam dates |
+| `walking_time` | NUSMods | Distance and walking minutes between two venues or coordinates |
+| `academic_week` | None | The NUS academic week for a date, including Recess and Reading Week |
+
+Each tool is one small typed file in [`local/src/tools/`](local/src/tools) with tests in [`local/test/`](local/test). The two skills in `skills/` also call them through `scripts/run.sh`. [AGENTS.md](AGENTS.md) explains how to run, test and rebuild them, and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) lists the open source projects that informed the designs.
+
 ## Tools of the hosted server
 
 All ten tools are read-only and need no sign-in. None books, buys, signs in or changes anything.
@@ -95,7 +118,7 @@ Nothing. There is no plan, no credit and no account.
 
 The server stores nothing about you. Your question goes to your AI app as usual, and the tool call sends only the stop, module code or search text to the hosted endpoint. The endpoint keeps no user data and uses no cookies. See the [privacy policy](https://www.nusmaps.com/app/privacy-policy).
 
-## Run it yourself
+## Run the hosted server yourself
 
 ```sh
 cd server
@@ -109,7 +132,7 @@ Then connect a client to `http://localhost:8787/mcp`. The handler in `server/src
 
 `main` holds development source. The `release` branch and [GitHub Releases](https://github.com/Kelin-Studio/nus-mcp/releases) hold tagged packages. Directory listings follow their own update process, so check the version a directory offers separately.
 
-To check changes, run this in `server/`:
+The repository has two packages: `local/` (the free tools, published to npm as `nus-mcp`) and `server/` (the hosted endpoint). To check changes, run this in each of them:
 
 ```sh
 npx tsc --noEmit
@@ -122,6 +145,7 @@ See [AGENTS.md](AGENTS.md) for the rules agents follow when they change this rep
 
 - [Developer guide](https://www.nusmaps.com/developers)
 - [Install guide for AI agents](llms-install.md)
+- [Third party notices](THIRD_PARTY_NOTICES.md)
 - [llms.txt](https://www.nusmaps.com/llms.txt) and [agents.md](https://www.nusmaps.com/agents.md)
 - [Server card](https://www.nusmaps.com/.well-known/mcp/server-card.json)
 - [Support](https://www.nusmaps.com/support)
