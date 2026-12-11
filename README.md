@@ -20,6 +20,7 @@
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=com.nusmaps/mcp"><img src="https://img.shields.io/badge/MCP_Registry-com.nusmaps%2Fmcp-EF7C00" alt="Official MCP Registry"></a>
   <a href="https://github.com/Kelin-Studio/nus-mcp/releases"><img src="https://img.shields.io/github/v/release/Kelin-Studio/nus-mcp?color=EF7C00" alt="Latest release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-EF7C00" alt="MIT licence"></a>
+  <a href="https://m8ven.ai/mcp/kelin-studio/nus-mcp?s=readme"><img src="https://m8ven.ai/badge/mcp/kelin-studio/nus-mcp" alt="M8ven Score"></a>
 </p>
 
 <p align="center">
